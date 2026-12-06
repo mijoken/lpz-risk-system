@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "phase": "2L-O8.1-F-final-github-only-cutover-audit",
-  "generated_at_utc": "2026-12-06T10:39:21Z",
+  "generated_at_utc": "2026-12-06T11:41:11Z",
   "state": "WAIT_GITHUB_ONLY_EVIDENCE",
   "cutover_ready": false,
   "github_only_production_start_date": "2026-10-01",
@@ -177,11 +177,11 @@
     "runtime": {
       "collector": {
         "name": "prospective_self_healing_collector",
-        "state": "WAIT",
-        "latest_success_created_at_utc": "2026-12-06T04:33:14Z",
-        "latest_success_run_id": 47608777087,
+        "state": "PASS",
+        "latest_success_created_at_utc": "2026-12-06T11:22:06Z",
+        "latest_success_run_id": 47643436822,
         "latest_success_event": "workflow_dispatch",
-        "latest_success_age_minutes": 366.12732768333336,
+        "latest_success_age_minutes": 19.092912899999998,
         "freshness_limit_minutes": 120.0,
         "latest_completed_conclusion": "success",
         "latest_failure_after_success": false,
@@ -193,7 +193,7 @@
         "latest_success_created_at_utc": "2026-12-06T10:37:40Z",
         "latest_success_run_id": 47639457225,
         "latest_success_event": "schedule",
-        "latest_success_age_minutes": 1.69399435,
+        "latest_success_age_minutes": 63.52624623333334,
         "freshness_limit_minutes": 2880.0,
         "latest_completed_conclusion": "success",
         "latest_failure_after_success": false,
@@ -205,7 +205,7 @@
         "latest_success_created_at_utc": "2026-12-06T04:10:00Z",
         "latest_success_run_id": 47606841218,
         "latest_success_event": "schedule",
-        "latest_success_age_minutes": 389.3606610166667,
+        "latest_success_age_minutes": 451.1929129,
         "freshness_limit_minutes": 240.0,
         "latest_completed_conclusion": "success",
         "latest_failure_after_success": false,
@@ -227,7 +227,6 @@
   },
   "blockers": [
     "TWO_CONSECUTIVE_GITHUB_ONLY_CANONICAL_96_OF_96_DAYS",
-    "COLLECTOR_FRESHNESS_WITHIN_RECOVERY_HORIZON",
     "PUBLIC_PRODUCTION_RUNTIME_FRESHNESS"
   ],
   "risk_engine_allowed": false,
