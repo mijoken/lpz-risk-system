@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "phase": "2L-O8.1-F-final-github-only-cutover-audit",
-  "generated_at_utc": "2026-12-13T16:18:01Z",
+  "generated_at_utc": "2026-12-13T17:22:31Z",
   "state": "WAIT_GITHUB_ONLY_EVIDENCE",
   "cutover_ready": false,
   "github_only_production_start_date": "2026-10-01",
@@ -177,11 +177,11 @@
     "runtime": {
       "collector": {
         "name": "prospective_self_healing_collector",
-        "state": "PASS",
+        "state": "WAIT",
         "latest_success_created_at_utc": "2026-12-13T15:20:16Z",
         "latest_success_run_id": 49127031275,
         "latest_success_event": "workflow_dispatch",
-        "latest_success_age_minutes": 57.7638626,
+        "latest_success_age_minutes": 122.25195699999999,
         "freshness_limit_minutes": 120.0,
         "latest_completed_conclusion": "success",
         "latest_failure_after_success": false,
@@ -193,7 +193,7 @@
         "latest_success_created_at_utc": "2026-12-13T16:16:51Z",
         "latest_success_run_id": 49133006892,
         "latest_success_event": "schedule",
-        "latest_success_age_minutes": 1.1805292666666667,
+        "latest_success_age_minutes": 65.66862366666666,
         "freshness_limit_minutes": 2880.0,
         "latest_completed_conclusion": "success",
         "latest_failure_after_success": false,
@@ -205,7 +205,7 @@
         "latest_success_created_at_utc": "2026-12-13T06:01:35Z",
         "latest_success_run_id": 49074537314,
         "latest_success_event": "schedule",
-        "latest_success_age_minutes": 616.4471959333333,
+        "latest_success_age_minutes": 680.9352903333333,
         "freshness_limit_minutes": 240.0,
         "latest_completed_conclusion": "success",
         "latest_failure_after_success": false,
@@ -227,6 +227,7 @@
   },
   "blockers": [
     "TWO_CONSECUTIVE_GITHUB_ONLY_CANONICAL_96_OF_96_DAYS",
+    "COLLECTOR_FRESHNESS_WITHIN_RECOVERY_HORIZON",
     "PUBLIC_PRODUCTION_RUNTIME_FRESHNESS"
   ],
   "risk_engine_allowed": false,
