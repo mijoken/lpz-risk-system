@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "phase": "2L-O8.1-F-final-github-only-cutover-audit",
-  "generated_at_utc": "2026-12-16T13:37:53Z",
+  "generated_at_utc": "2026-12-16T14:10:07Z",
   "state": "WAIT_GITHUB_ONLY_EVIDENCE",
   "cutover_ready": false,
   "github_only_production_start_date": "2026-10-01",
@@ -177,11 +177,11 @@
     "runtime": {
       "collector": {
         "name": "prospective_self_healing_collector",
-        "state": "WAIT",
-        "latest_success_created_at_utc": "2026-12-16T08:21:17Z",
-        "latest_success_run_id": 49752401488,
-        "latest_success_event": "workflow_dispatch",
-        "latest_success_age_minutes": 316.60201185,
+        "state": "PASS",
+        "latest_success_created_at_utc": "2026-12-16T14:00:04Z",
+        "latest_success_run_id": 49814018255,
+        "latest_success_event": "workflow_run",
+        "latest_success_age_minutes": 10.061276633333334,
         "freshness_limit_minutes": 120.0,
         "latest_completed_conclusion": "success",
         "latest_failure_after_success": false,
@@ -193,7 +193,7 @@
         "latest_success_created_at_utc": "2026-12-16T13:36:36Z",
         "latest_success_run_id": 49809467460,
         "latest_success_event": "schedule",
-        "latest_success_age_minutes": 1.2853451833333334,
+        "latest_success_age_minutes": 33.5279433,
         "freshness_limit_minutes": 2880.0,
         "latest_completed_conclusion": "success",
         "latest_failure_after_success": false,
@@ -201,11 +201,11 @@
       },
       "public": {
         "name": "public_pages_production",
-        "state": "WAIT",
-        "latest_success_created_at_utc": "2026-12-16T02:56:21Z",
-        "latest_success_run_id": 49705748025,
+        "state": "PASS",
+        "latest_success_created_at_utc": "2026-12-16T13:58:39Z",
+        "latest_success_run_id": 49813752390,
         "latest_success_event": "schedule",
-        "latest_success_age_minutes": 641.5353451833333,
+        "latest_success_age_minutes": 11.4779433,
         "freshness_limit_minutes": 240.0,
         "latest_completed_conclusion": "success",
         "latest_failure_after_success": false,
@@ -226,9 +226,7 @@
     }
   },
   "blockers": [
-    "TWO_CONSECUTIVE_GITHUB_ONLY_CANONICAL_96_OF_96_DAYS",
-    "COLLECTOR_FRESHNESS_WITHIN_RECOVERY_HORIZON",
-    "PUBLIC_PRODUCTION_RUNTIME_FRESHNESS"
+    "TWO_CONSECUTIVE_GITHUB_ONLY_CANONICAL_96_OF_96_DAYS"
   ],
   "risk_engine_allowed": false,
   "public_risk_release_allowed": false,
